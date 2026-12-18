@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ХранительПРО: запись на личное посещение</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="header">
+        <div><b>ХранительПРО: ВЕБ-СЕРВИС ДЛЯ ЗАКАЗА ПРОПУСКОВ</b></div>
+        <a href="index.html">На главную</a>
+    </div>
+
+    <div class="main">
+        <h2 style="text-align: center;">Форма записи на посещение мероприятия</h2>
+
+        <!-- верхний ряд -->
+        <div class="row-blocks">
+            <div class="card-block">
+                <div class="card-title">Информация для пропуска</div>
+                <div class="card-body">
+                    <label>Срок действия заявки:</label>
+                    <div class="inline">
+                        с* <input type="date" id="visitDate"> по <input type="date" id="endDate">
+                    </div>
+                    <label>Цель посещения:</label>
+                    <input type="text" id="purpose">
+                </div>
+            </div>
+
+            <div class="card-block">
+                <div class="card-title">Принимающая сторона</div>
+                <div class="card-body">
+                    <label>Подразделение*:</label>
+                    <select id="departmentSelect" onchange="loadEmployees()"></select>
+                    <label>ФИО*:</label>
+                    <select id="employeeSelect"></select>
+                </div>
+            </div>
+        </div>
+
+        <!-- средний ряд -->
+        <div class="card-block">
+            <div class="card-title">Информация о посетителе</div>
+            <div class="card-body row-blocks">
+                <div class="col">
+                    <label>Фамилия*: <input type="text" id="surname"></label>
+                    <label>Имя*: <input type="text" id="name"></label>
+                    <label>Отчество: <input type="text" id="patronymic"></label>
+                    <label>Телефон: <input type="text" id="phone"></label>
+                    <label>E-mail*: <input type="email" id="email"></label>
+                </div>
+                <div class="col">
+                    <label>Организация: <input type="text" id="organization"></label>
+                    <label>Примечание*: <input type="text" id="note"></label>
+                    <label>Дата рождения*: <input type="date" id="birth"></label>
+                    <label>Серия*: <input type="text" id="passportSeries" maxlength="4"></label>
+                    <label>Номер*: <input type="text" id="passportNumber" maxlength="6"></label>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- нижний ряд -->
+        <div class="row-blocks" style="align-items: center;">
+            <div class="card-block" style="flex: 1;">
+                <div class="card-title">Прикрепляемые документы</div>
+                <div class="card-body">
+                    <label>ПРИКРЕПИТЬ ФАЙЛ (.pdf)*: <input type="file" id="pdfFile" accept=".pdf"></label>
+                </div>
+            </div>
+
+            <div style="display: flex; gap: 15px;">
+                <button type="button" onclick="clearForm()">Очистить форму</button>
+                <button type="button" onclick="sendRequest('personal')">Оформить заявку</button>
+            </div>
+        </div>
+
+        <p id="statusMsg"></p>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>

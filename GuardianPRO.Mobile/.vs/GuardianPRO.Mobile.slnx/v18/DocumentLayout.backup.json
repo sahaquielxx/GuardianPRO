@@ -1,0 +1,82 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\VsProjects\\GuardianPRO.Api\\GuardianPRO.Mobile\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2175B0D0-C617-4367-B8B7-D3C9F6200CB0}|GuardianPRO.Mobile\\GuardianPRO.Mobile.csproj|c:\\vsprojects\\guardianpro.api\\guardianpro.mobile\\guardianpro.mobile\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2175B0D0-C617-4367-B8B7-D3C9F6200CB0}|GuardianPRO.Mobile\\GuardianPRO.Mobile.csproj|solutionrelative:guardianpro.mobile\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2175B0D0-C617-4367-B8B7-D3C9F6200CB0}|GuardianPRO.Mobile\\GuardianPRO.Mobile.csproj|c:\\vsprojects\\guardianpro.api\\guardianpro.mobile\\guardianpro.mobile\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{2175B0D0-C617-4367-B8B7-D3C9F6200CB0}|GuardianPRO.Mobile\\GuardianPRO.Mobile.csproj|solutionrelative:guardianpro.mobile\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2175B0D0-C617-4367-B8B7-D3C9F6200CB0}|GuardianPRO.Mobile\\GuardianPRO.Mobile.csproj|c:\\vsprojects\\guardianpro.api\\guardianpro.mobile\\guardianpro.mobile\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{2175B0D0-C617-4367-B8B7-D3C9F6200CB0}|GuardianPRO.Mobile\\GuardianPRO.Mobile.csproj|solutionrelative:guardianpro.mobile\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e1b7d1f8-9b3c-49b1-8f4f-bfc63a88835d}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainPage.xaml.cs",
+              "DocumentMoniker": "C:\\VsProjects\\GuardianPRO.Api\\GuardianPRO.Mobile\\GuardianPRO.Mobile\\MainPage.xaml.cs",
+              "RelativeDocumentMoniker": "GuardianPRO.Mobile\\MainPage.xaml.cs",
+              "ToolTip": "C:\\VsProjects\\GuardianPRO.Api\\GuardianPRO.Mobile\\GuardianPRO.Mobile\\MainPage.xaml.cs",
+              "RelativeToolTip": "GuardianPRO.Mobile\\MainPage.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-17T20:22:52.034Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "App.xaml",
+              "DocumentMoniker": "C:\\VsProjects\\GuardianPRO.Api\\GuardianPRO.Mobile\\GuardianPRO.Mobile\\App.xaml",
+              "RelativeDocumentMoniker": "GuardianPRO.Mobile\\App.xaml",
+              "ToolTip": "C:\\VsProjects\\GuardianPRO.Api\\GuardianPRO.Mobile\\GuardianPRO.Mobile\\App.xaml",
+              "RelativeToolTip": "GuardianPRO.Mobile\\App.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-12-17T20:15:36.196Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MainPage.xaml",
+              "DocumentMoniker": "C:\\VsProjects\\GuardianPRO.Api\\GuardianPRO.Mobile\\GuardianPRO.Mobile\\MainPage.xaml",
+              "RelativeDocumentMoniker": "GuardianPRO.Mobile\\MainPage.xaml",
+              "ToolTip": "C:\\VsProjects\\GuardianPRO.Api\\GuardianPRO.Mobile\\GuardianPRO.Mobile\\MainPage.xaml",
+              "RelativeToolTip": "GuardianPRO.Mobile\\MainPage.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-12-17T20:10:07.816Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

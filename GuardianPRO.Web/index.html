@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>ХранительПРО</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="header">
+        <span><b>ХранительПРО: ВЕБ-СЕРВИС ДЛЯ ЗАКАЗА ПРОПУСКОВ</b></span>
+        <div id="userInfo"></div>
+    </div>
+
+    <div class="main">
+        <div id="authBlock" class="menu">
+            <!-- вход -->
+            <div class="box">
+                <h3>Вход в систему</h3>
+                <input type="text" id="loginInput" placeholder="Логин">
+                <input type="password" id="passwordInput" placeholder="Пароль">
+                <button onclick="login()">Войти</button>
+                <p id="loginError" class="error"></p>
+            </div>
+
+            <!-- регистрация -->
+            <div class="box">
+                <h3>Регистрация</h3>
+                <input type="text" id="regSurname" placeholder="Фамилия">
+                <input type="text" id="regName" placeholder="Имя">
+                <input type="email" id="regEmail" placeholder="E-mail">
+                <label>Дата рождения:</label>
+                <input type="date" id="regBirth">
+                <input type="text" id="regSeries" placeholder="Серия паспорта (4 цифры)" maxlength="4">
+                <input type="text" id="regNumber" placeholder="Номер паспорта (6 цифр)" maxlength="6">
+                <input type="text" id="regLogin" placeholder="Логин">
+                <input type="password" id="regPassword" placeholder="Пароль (8+ симв., Аа, 1, !)">
+                <button onclick="register()">Зарегистрироваться</button>
+                <p id="regError" class="error"></p>
+            </div>
+        </div>
+
+        <!-- тип посещения -->
+        <div id="menuBlock" class="hidden">
+            <h3>Выберите тип посещения:</h3>
+            <div class="menu">
+                <a href="personal.html" class="card">Личное посещение</a>
+                <a href="group.html" class="card">Групповое посещение</a>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>

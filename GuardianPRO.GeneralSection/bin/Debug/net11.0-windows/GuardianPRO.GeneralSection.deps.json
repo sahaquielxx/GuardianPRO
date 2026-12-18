@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v11.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v11.0": {
+      "GuardianPRO.GeneralSection/1.0.0": {
+        "runtime": {
+          "GuardianPRO.GeneralSection.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "GuardianPRO.GeneralSection/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

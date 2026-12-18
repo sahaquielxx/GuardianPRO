@@ -1,0 +1,115 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\VsProjects\\GuardianPRO.Api\\GuardianPRO.Department\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4E59A866-9119-5227-F54E-DF2315F0DC29}|GuardianPRO.Department.csproj|c:\\vsprojects\\guardianpro.api\\guardianpro.department\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4E59A866-9119-5227-F54E-DF2315F0DC29}|GuardianPRO.Department.csproj|solutionrelative:mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4E59A866-9119-5227-F54E-DF2315F0DC29}|GuardianPRO.Department.csproj|c:\\vsprojects\\guardianpro.api\\guardianpro.department\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{4E59A866-9119-5227-F54E-DF2315F0DC29}|GuardianPRO.Department.csproj|solutionrelative:mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4E59A866-9119-5227-F54E-DF2315F0DC29}|GuardianPRO.Department.csproj|c:\\vsprojects\\guardianpro.api\\guardianpro.department\\departwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4E59A866-9119-5227-F54E-DF2315F0DC29}|GuardianPRO.Department.csproj|solutionrelative:departwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4E59A866-9119-5227-F54E-DF2315F0DC29}|GuardianPRO.Department.csproj|c:\\vsprojects\\guardianpro.api\\guardianpro.department\\departwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{4E59A866-9119-5227-F54E-DF2315F0DC29}|GuardianPRO.Department.csproj|solutionrelative:departwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4E59A866-9119-5227-F54E-DF2315F0DC29}|GuardianPRO.Department.csproj|c:\\vsprojects\\guardianpro.api\\guardianpro.department\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{4E59A866-9119-5227-F54E-DF2315F0DC29}|GuardianPRO.Department.csproj|solutionrelative:app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e1b7d1f8-9b3c-49b1-8f4f-bfc63a88835d}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "DepartWindow.xaml.cs",
+              "DocumentMoniker": "C:\\VsProjects\\GuardianPRO.Api\\GuardianPRO.Department\\DepartWindow.xaml.cs",
+              "RelativeDocumentMoniker": "DepartWindow.xaml.cs",
+              "ToolTip": "C:\\VsProjects\\GuardianPRO.Api\\GuardianPRO.Department\\DepartWindow.xaml.cs",
+              "RelativeToolTip": "DepartWindow.xaml.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAACYAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-17T19:57:15.414Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "DepartWindow.xaml",
+              "DocumentMoniker": "C:\\VsProjects\\GuardianPRO.Api\\GuardianPRO.Department\\DepartWindow.xaml",
+              "RelativeDocumentMoniker": "DepartWindow.xaml",
+              "ToolTip": "C:\\VsProjects\\GuardianPRO.Api\\GuardianPRO.Department\\DepartWindow.xaml",
+              "RelativeToolTip": "DepartWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-12-17T19:56:21.922Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\VsProjects\\GuardianPRO.Api\\GuardianPRO.Department\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "MainWindow.xaml.cs",
+              "ToolTip": "C:\\VsProjects\\GuardianPRO.Api\\GuardianPRO.Department\\MainWindow.xaml.cs",
+              "RelativeToolTip": "MainWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-17T19:54:08.782Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\VsProjects\\GuardianPRO.Api\\GuardianPRO.Department\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "MainWindow.xaml",
+              "ToolTip": "C:\\VsProjects\\GuardianPRO.Api\\GuardianPRO.Department\\MainWindow.xaml",
+              "RelativeToolTip": "MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-12-17T19:47:34.557Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "App.xaml",
+              "DocumentMoniker": "C:\\VsProjects\\GuardianPRO.Api\\GuardianPRO.Department\\App.xaml",
+              "RelativeDocumentMoniker": "App.xaml",
+              "ToolTip": "C:\\VsProjects\\GuardianPRO.Api\\GuardianPRO.Department\\App.xaml",
+              "RelativeToolTip": "App.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-12-17T19:46:34.029Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

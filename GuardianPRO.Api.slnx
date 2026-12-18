@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="GuardianPRO.Api/GuardianPRO.Api.csproj" />
+  <Project Path="Session3ClassLibrary/Session3ClassLibrary.csproj" Id="64b7a70e-d6ba-409b-9729-537fa2818e05" />
+</Solution>

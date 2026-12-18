@@ -1,0 +1,6 @@
+C:\VsProjects\GuardianPRO.Api\Session3ClassLibrary\bin\Debug\Session3ClassLibrary.dll
+C:\VsProjects\GuardianPRO.Api\Session3ClassLibrary\bin\Debug\Session3ClassLibrary.pdb
+C:\VsProjects\GuardianPRO.Api\Session3ClassLibrary\obj\Debug\Session3ClassLibrary.csproj.AssemblyReference.cache
+C:\VsProjects\GuardianPRO.Api\Session3ClassLibrary\obj\Debug\Session3ClassLibrary.csproj.CoreCompileInputs.cache
+C:\VsProjects\GuardianPRO.Api\Session3ClassLibrary\obj\Debug\Session3ClassLibrary.dll
+C:\VsProjects\GuardianPRO.Api\Session3ClassLibrary\obj\Debug\Session3ClassLibrary.pdb
